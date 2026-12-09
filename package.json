@@ -34,6 +34,7 @@
     "typescript": "^5"
   },
   "resolutions": {
-    "postcss": "8.5.34"
+    "postcss": "8.5.34",
+    "fflate": "0.8.4"
   }
 }
